@@ -1,4 +1,3 @@
-```markdown
 # Mortgage Savings Simulator
 
 A deterministic Python simulator for modelling how long it takes to accumulate a house deposit under different savings and salary scenarios, and for solving the inverse problem: given a fixed  deadline, what savings rate is required?
@@ -36,5 +35,4 @@ An earlier development version of this project lives in a separate archived repo
 ## Licence
 
 MIT
-```
 
